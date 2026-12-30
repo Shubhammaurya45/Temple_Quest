@@ -9,6 +9,11 @@
 </p>
 
 <p align="center">
+  
+  <a href="https://shubhammaurya45.itch.io/temple-quest">
+    <img src="https://img.shields.io/badge/Download-Play%20on%20itch.io-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io">
+  </a>
+  
   <img src="https://img.shields.io/badge/Unity-6000.7.1f1-black?logo=unity" alt="Unity Version"/>
   <img src="https://img.shields.io/badge/Render%20Pipeline-URP-blue" alt="URP"/>
   <img src="https://img.shields.io/badge/Genre-3D%20Endless%20Runner-orange" alt="Genre"/>
